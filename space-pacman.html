@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cosmic Muncher</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap">
+  <div id="title">✦ GHOST MUNCHER ✦</div>
+  <div id="hud">
+    <div id="score">SCORE: 0</div>
+    <div id="level">SECTOR 1</div>
+    <div id="lives">SHIPS:</div>
+  </div>
+  <div style="position:relative;">
+    <canvas id="game" width="380" height="420"></canvas>
+    <div id="overlay">
+      <h1>GHOST MUNCHER</h1>
+      <p>Pilot your ship through the star field,<br>gobble energy dots, and dodge the alien swarm.<br>Grab a Nova Orb to turn the tables!</p>
+      <button id="startBtn">LAUNCH MISSION</button>
+      <p id="controls-hint">Arrow keys / WASD to move • Tap the pad below on mobile</p>
+    </div>
+  </div>
+  <div id="touchpad">
+    <div></div><button data-dir="up">▲</button><div></div>
+    <button data-dir="left">◀</button><div></div><button data-dir="right">▶</button>
+    <div></div><button data-dir="down">▼</button><div></div>
+  </div>
+  <div id="controls">
+    <button id="playBtn">▶ Play</button>
+    <button id="pauseBtn">⏸ Pause</button>
+    <button id="restartBtn">⟲ Restart</button>
+    <button id="stopBtn">⏹ Stop</button>
+  </div>
+</div>
+
+<script src="js/game.js"></script>
+</body>
+</html>
